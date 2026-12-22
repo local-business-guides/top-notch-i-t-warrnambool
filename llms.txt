@@ -15,7 +15,6 @@
 - Web hosting company
 
 ## Guides
-- [Responsive Web Design Warrnambool for Local Businesses](https://local-business-guides.github.io/top-notch-i-t-warrnambool/responsive-web-design-warrnambool/): Responsive Web Design Warrnambool helps make your site easier to use on phones and computers. Talk with Top Notch I.T about your website.
 - [Web design warrnambool for local businesses](https://local-business-guides.github.io/top-notch-i-t-warrnambool/web-design-warrnambool/): Web design Warrnambool for a clear, mobile-friendly site that helps customers find your services and enquire. Call Top Notch I.T to discuss your plans.
 - [Wordpress Design in Warrnambool](https://local-business-guides.github.io/top-notch-i-t-warrnambool/wordpress-design-warrnambool/): For wordpress design in warrnambool, choose a provider who can make your site clear on a phone, easy to use, and simple for customers to act on.
 - [Web Designer in Warrnambool](https://local-business-guides.github.io/top-notch-i-t-warrnambool/web-designer-warrnambool/): If you’re looking for a web designer in Warrnambool, start with someone who can explain the work clearly and build around what your customers need to do on th
@@ -31,6 +30,7 @@
 - [Wordpress Website Design in Warrnambool for Cafes](https://local-business-guides.github.io/top-notch-i-t-warrnambool/wordpress-website-design-in-warrnambool-for-cafes/): If you are asking about WordPress website design in Warrnambool for cafes, a good site should make your menu, location, hours, and booking or ordering options
 - [Can I Hire Website Support in Warrnambool?](https://local-business-guides.github.io/top-notch-i-t-warrnambool/can-i-hire-website-support-in-warrnambool/): If you're asking, "can i hire website support in warrnambool?" Yes, you can hire a local provider for help with website design, hosting, or ongoing support.
 - [Small Business Web Hosting in Warrnambool with Email](https://local-business-guides.github.io/top-notch-i-t-warrnambool/small-business-web-hosting-in-warrnambool-with-email/): If you're asking about small business web hosting in Warrnambool with email, look for a provider who can coordinate your website, domain settings, business
+- [Responsive Web Design Warrnambool for Local Businesses](https://local-business-guides.github.io/top-notch-i-t-warrnambool/responsive-web-design-warrnambool/): Responsive Web Design Warrnambool helps make your site easier to use on phones and computers. Talk with Top Notch I.T about your website.
 - [Website Designer Warrnambool for a better business site](https://local-business-guides.github.io/top-notch-i-t-warrnambool/website-designer-warrnambool/): Website Designer Warrnambool for a practical, mobile-ready site shaped around your business. Call Top Notch I.T to discuss your goals and next steps today.
 - [Website Development Warrnambool for Local Businesses](https://local-business-guides.github.io/top-notch-i-t-warrnambool/website-development-warrnambool/): Website Development Warrnambool for a mobile-friendly site that explains your services and guides enquiries. Speak with Top Notch I.T in Warrnambool today.
 - [Website Redesign Warrnambool That Makes Your Site Clearer](https://local-business-guides.github.io/top-notch-i-t-warrnambool/website-redesign-warrnambool/): Website Redesign Warrnambool to refresh your site, improve mobile use and make services easier to find. Call Top Notch I.T in Warrnambool to discuss it.
@@ -58,4 +58,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/top-notch-i-t-warrnambool/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/top-notch-i-t-warrnambool/news/rss.xml)
-- [Main resource site](https://top-notch-it-web-and-computer-warrnambool.localwebsites.chatgpt.site)
+- [Main resource site](https://top-notch-it-warrnambool.localwebsites.chatgpt.site)
